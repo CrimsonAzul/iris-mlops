@@ -25,7 +25,7 @@ def train():
     models = {
         "LogisticRegression": LogisticRegression(max_iter=1000),
         "RandomForest": RandomForestClassifier(
-            n_estimators=100,
+            n_estimators=200,
             random_state=42,
         ),
     }
