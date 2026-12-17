@@ -11,4 +11,4 @@ scrape_configs:
 
     static_configs:
       - targets:
-          - "VOTRE-HOTE-AZURE.azurewebsites.net"
+          - "iris-mlops-elmehdi.azurewebsites.net"
