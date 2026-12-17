@@ -179,7 +179,7 @@ jobs:
       - name: Install JMeter
         run: |
           curl -fSL \
-            https://archive.apache.org/dist/jmeter/binaries/apache-jmeter-5.6.3.tgz \
+            https://dlcdn.apache.org/jmeter/binaries/apache-jmeter-5.6.3.tgz \
             -o jmeter.tgz
 
           tar -xzf jmeter.tgz
