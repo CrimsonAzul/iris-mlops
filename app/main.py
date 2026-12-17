@@ -33,7 +33,7 @@ def get_model():
 
 @app.get("/")
 def home():
-    return {'message': 'Iris API'}
+    return {"message": "Iris API"}
 
 
 @app.get("/health")
