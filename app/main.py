@@ -61,29 +61,3 @@ def predict(data: IrisInput):
     PREDICTIONS.labels(classe=str(prediction)).inc()
 
     return {"prediction": prediction}
-
-
-@app.get("/model-info")
-def model_info():
-    model = get_model()
-    name = type(model).__name__
-    params = model.get_params()
-    classes = [int(c) for c in getattr(model, "classes_", [])]
-    labels = {0: "setosa", 1: "versicolor", 2: "virginica"}
-    described = []
-    for c in classes:
-        described.append(
-            {
-                "id": c,
-                "label": labels.get(c, "inconnue"),
-            }
-        )
-    n_features = getattr(model, "n_features_in_", None)
-    summary = {
-        "model": name,
-        "n_features": n_features,
-        "classes": described,
-        "max_iter": params.get("max_iter"),
-        "n_estimators": params.get("n_estimators"),
-    }
-    return summary
