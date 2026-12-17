@@ -1,5 +1,4 @@
 from functools import lru_cache
-import os
 
 import joblib
 from fastapi import FastAPI
@@ -34,7 +33,7 @@ def get_model():
 
 @app.get("/")
 def home():
-    return {"message": "Iris API"}
+    return {'message': 'Iris API'}
 
 
 @app.get("/health")
